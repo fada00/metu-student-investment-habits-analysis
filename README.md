@@ -15,4 +15,5 @@ This study examines the spending habits, risk appetite and investment preference
 
 ### 📂 Repository Structure
 * `data/`: Anonymized survey results (CSV).
+* dataset: https://www.kaggle.com/datasets/fatihdll/investment-behaviors-of-students-in-metu
 * `docs/`: Full research paper (PDF) detailing the ANOVA tables and regression models.
